@@ -1,7 +1,7 @@
-# Defining seperate send/reveive topics
+# Defining seperate send and reveive topics
 Topics can be differentiated by using the "recv" and "send" parameters instead of "topic".
 
-For Example this:
+For example this:
 ```
 "MQTTtopics": [
   {
