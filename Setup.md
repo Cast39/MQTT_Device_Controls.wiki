@@ -22,4 +22,4 @@ This time we choose to model a Washing Machine (A overview of supported visuals 
 
 ![grafik](https://user-images.githubusercontent.com/29007078/194731064-8d62c55e-3205-45e3-884d-3ab637731d39.png)
 
-For further info have a look [here](https://github.com/Cast39/MQTT_Device_Controls/wiki/Config-file-creation)
+For further info have a look [here](https://github.com/Cast39/MQTT_Device_Controls/wiki/Advanced-Features)
