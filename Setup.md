@@ -10,6 +10,7 @@ this config would result in this Entry in the Device Controls menu:
 
 
 When tapping on it it will connect to the specified MQTT Server, send the onCommand to the Server and change the visual appearance of the button:
+
 ![Screenshot_20221009-005835](https://user-images.githubusercontent.com/29007078/194730759-2b2d4c6a-4b98-4e4c-accf-e72076c2e28a.png)
 
 ## Config with two Controls
