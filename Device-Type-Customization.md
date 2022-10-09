@@ -1,6 +1,6 @@
 The Icon and Color can be changed by defining a Device Type. The following tables are a summyary of this [Android developer Page](https://developer.android.com/reference/android/service/controls/DeviceTypes)
 
-Common Device Types Are:
+# Common Devices
 | Description | Number |
 | ----------- | ------ |
 | Generic open/close | -3 |
@@ -16,7 +16,7 @@ Common Device Types Are:
 | Thermostat | 49 |
 
 
-Complete List:
+# Complete List
 | Description | Number |
 | ----------- | ------ |
 | Generic temp setting | -6 |
